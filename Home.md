@@ -1,1 +1,1 @@
-Welcome to the tribe wiki!
+Welcome to the tribe wiki!  View list of [pages](https://github.com/chadrem/tribe/wiki/Performance) in order to continue.
