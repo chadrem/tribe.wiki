@@ -48,3 +48,11 @@ Each actor increments the integer before passing it to the next in line.
 
 - MRI Ruby 1.9.3p362: 18,518 messages/sec
 - Jruby 1.7.2 with Java 1.7.0_11: 29,411 messages/sec
+
+MRI Ruby was completely stock (installed via RVM).
+JRuby required a larger than default heap (JRUBY_OPTS="-J-Xmn512m -J-Xms2048m -J-Xmx2048m") in order to create the one million actors.
+
+### Conclusion
+
+JRuby provided a substantial performance boost over MRI Ruby.
+It is recommended that you use Tribe with JRuby if possible.
