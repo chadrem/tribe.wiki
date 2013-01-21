@@ -4,7 +4,7 @@ All tests are run on my development system (Macbook Air, 1.8Ghz dual core Intel 
 ## Messages per second
 
 This test creates one million named actors and passes an integer through each of them.
-Each actor increments the integer before passing it to the next in line.
+Each actor increments the integer before passing it to the next actor in line.
 
     class MyActor < Tribe::Actor
       private
