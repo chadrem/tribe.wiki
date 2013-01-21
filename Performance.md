@@ -1,3 +1,6 @@
+Below are a list of test which will give you a rough idea of what to expect from Tribe.
+All tests are run on my development system (Macbook Air 1.8Ghz Intel Core i7, 4GB RAM, OSX 10.8.2) unless otherwise noted.
+
 ## Messages per second
 
 This test creates one million named actors and passes an integer through each of them.
@@ -40,10 +43,6 @@ Each actor increments the integer before passing it to the next in line.
 
     $start_time = Time.now.utc
     Tribe.registry['actor_0'].enqueue(:my_custom, 0)
-
-### Test System
-
-Test system: Macbook Air 1.8Ghz Intel Core i7, 4GB RAM, OSX 10.8.2
 
 ### Results
 
