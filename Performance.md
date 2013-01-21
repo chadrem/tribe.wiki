@@ -52,7 +52,7 @@ Each actor increments the integer before passing it to the next actor in line.
 ### Tuning
 
 - MRI Ruby: none
-- JRuby: JRUBY_OPTS="-J-Xmn512m -J-Xms2048m -J-Xmx2048m"
+- JRuby: JRUBY_OPTS="-J-Xmn512m -J-Xms2048m -J-Xmx2048m -J-server"
 
 ### Conclusion
 
