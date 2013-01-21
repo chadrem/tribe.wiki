@@ -1,4 +1,4 @@
-Below are a list of test which will give you a rough idea of what to expect from Tribe.
+Below are a list of tests which will give you a rough idea of what to expect from Tribe.
 All tests are run on my development system (Macbook Air, 1.8Ghz dual core Intel i7, 4GB RAM, OSX 10.8.2) unless otherwise noted.
 
 ## Messages per second
