@@ -1,1 +1,1 @@
-Welcome to the tribe wiki!  View list of [pages](https://github.com/chadrem/tribe/wiki) in order to continue.
+Welcome to the tribe wiki!  View list of [pages](https://github.com/chadrem/tribe/wiki/_pages) in order to continue.
