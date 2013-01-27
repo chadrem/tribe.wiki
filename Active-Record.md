@@ -32,4 +32,3 @@ Include the mixin in your custom actor class:
     end
 
 Your actor will now checkout an Active Record connection for each event that it processes.
-The connection will be returned to the pool after the event is processed.
