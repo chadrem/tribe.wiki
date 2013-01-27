@@ -1,6 +1,6 @@
 Integrating Tribe actors with Active Record is a simple process.
 
-Make sure Active Record is setup to use connection pooling.  Below is an example for Rails development mode.  Note that you will need to make sure your pool size is large enough.  Tribe defaults to 20 worker threads so the below pool size of 50 is more than enough:
+Make sure Active Record is setup to use connection pooling.  Below is an example for Rails development mode.  You will need to make sure your pool size is large enough.  Tribe defaults to 20 worker threads so the below pool size of 50 is more than enough:
 
     development:
       adapter: mysql2
