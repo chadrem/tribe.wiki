@@ -8,32 +8,14 @@ Each actor increments the integer before passing it to the next actor.  Note tha
 
     class MyActor < Tribe::Actor
       private
-      def initialize(options = {})
-        super
-      end
 
-      def process_event(event)
-        case event.command
-        when :my_custom
-          my_custom_handler(event)
-        end
-      end
-
-      def my_custom_handler(event)
+      def on_my_custom(event)
         if event.data == 999999
           puts "Finished! #{1000000.to_f / (Time.now.utc.to_i - $start_time.to_i)}/s"
         else
           puts event.data if event.data % 10000 == 0
           Tribe.registry["actor_#{event.data}"].enqueue(:my_custom, event.data + 1)
         end
-      end
-
-      def exception_handler(e)
-        puts concat_e("MyActor (#{identifier}) died.", e)
-      end
-
-      def shutdown_handler(event)
-        puts "MyActor (#{identifier}) is shutting down.  Put cleanup code here."
       end
     end
 
