@@ -39,4 +39,4 @@ Each actor increments the integer before passing it to the next actor.  Note tha
 ### Conclusion
 
 JRuby provided a substantial performance boost over MRI Ruby.
-It is recommended that you use Tribe with JRuby 1.7 and Java 1.7 if possible due to its increased thread and garbage collector performance.
+It is recommended that you use Tribe with JRuby 1.7 and Java 1.7 due to its increased thread and garbage collector performance.
