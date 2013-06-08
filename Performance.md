@@ -14,7 +14,7 @@ Each actor increments the integer before passing it to the next actor.  Note tha
           puts "Finished! #{1000000.to_f / (Time.now.utc.to_i - $start_time.to_i)}/s"
         else
           puts event.data if event.data % 10000 == 0
-          Tribe.registry["actor_#{event.data}"].enqueue(:my_custom, event.data + 1)
+          Tribe.registry["actor_#{event.data}"].message!(:my_custom, event.data + 1)
         end
       end
     end
@@ -24,7 +24,7 @@ Each actor increments the integer before passing it to the next actor.  Note tha
     end
 
     $start_time = Time.now.utc
-    Tribe.registry['actor_0'].enqueue(:my_custom, 0)
+    Tribe.registry['actor_0'].message!(:my_custom, 0)
 
 ### Results
 
