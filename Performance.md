@@ -6,28 +6,27 @@ All tests are run on my development system (Macbook Air, 1.8Ghz dual core Intel 
 This test creates one million named actors and passes an integer through each of them.
 Each actor increments the integer before passing it to the next actor.  Note that this test won't use more than a few cores since only a couple actors are busy at any given time.
 
-COUNT = 1000000
+    COUNT = 1000000
 
-class MyActor < Tribe::Actor
-  private
+    class MyActor < Tribe::Actor
+      private
 
-  def on_my_custom(event)
-    if event.data == COUNT - 1
-      puts "Finished! #{COUNT.to_f / (Time.now.utc.to_i - $start_time.to_i)}/s"
-    else
-      puts event.data if event.data % 10000 == 0
-      Tribe.registry["actor_#{event.data}"].message!(:my_custom, event.data + 1)
+      def on_my_custom(event)
+        if event.data == COUNT - 1
+          puts "Finished! #{COUNT.to_f / (Time.now.utc.to_i - $start_time.to_i)}/s"
+        else
+          puts event.data if event.data % 10000 == 0
+          Tribe.registry["actor_#{event.data}"].message!(:my_custom, event.data + 1)
+        end
+      end
     end
-  end
-end
 
-COUNT.times do |i|
-  MyActor.new(:name => "actor_#{i}")
-end
+    COUNT.times do |i|
+      MyActor.new(:name => "actor_#{i}")
+    end
 
-$start_time = Time.now.utc
-Tribe.registry['actor_0'].message!(:my_custom, 0)
-
+    $start_time = Time.now.utc
+    Tribe.registry['actor_0'].message!(:my_custom, 0)
 
 ### Results
 
