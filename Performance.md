@@ -12,7 +12,7 @@ The goal is to maximize the use of multi-core systems.
 
 #### Results
 
-Each benchmark was run 3 times with a fresh IRB session (rake console):
+Each benchmark was run 3 times:
 
 - MRI Ruby 2.0.0p195: (15850, 15852, 16222) = 15,974 messages/second (average)
 - Jruby 1.7.4 with Java 1.7.0_13: (81499, 89214, 88589) = 86,434 messages/second (average)
