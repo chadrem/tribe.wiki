@@ -17,12 +17,12 @@ Each benchmark was run 3 times with a fresh IRB session (rake console):
 - MRI Ruby 2.0.0p195: (15850, 15852, 16222) = 15,974 messages/second (average)
 - Jruby 1.7.4 with Java 1.7.0_13: (81499, 89214, 88589) = 86,434 messages/second (average)
 
-### Tuning
+#### Tuning
 
 - MRI Ruby: none
 - JRuby: JRUBY_OPTS="-J-Xmn512m -J-Xms2048m -J-Xmx2048m -J-server"
 
-### Conclusion
+#### Conclusion
 
 JRuby provided a substantial performance boost over MRI Ruby.
 It is recommended that you use Tribe with JRuby 1.7 and Java 1.7 due to its increased thread and garbage collector performance.
