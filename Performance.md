@@ -1,7 +1,7 @@
 Below are a list of tests which will give you a rough idea of what to expect from Tribe.
 All tests are run on my development system (Macbook Air, 1.8Ghz dual core Intel i7, 4GB RAM, OSX 10.8.3).
 
-## Message Throughput
+### Message Throughput
 
 This test creates 100,000 actors, 20 counter objects, and increments each counter to 100,000.
 All 20 counters are incremented in parallel by passing the counter object between randomly selected actors.
