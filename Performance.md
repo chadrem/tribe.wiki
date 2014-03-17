@@ -8,7 +8,7 @@ All 20 counters are incremented in parallel by passing the counter object betwee
 The goal is to maximize the use of multi-core systems.
 
     require 'tribe/benchmark'
-    Tribe::Bechmark::Throughput.run
+    Tribe::Benchmark::Throughput.run
 
 #### Results
 
