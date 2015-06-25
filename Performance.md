@@ -1,5 +1,5 @@
 Below are a list of tests which will give you a rough idea of what to expect from Tribe.
-All tests are run on my development system (Macbook Air, 1.8Ghz dual core Intel i7, 4GB RAM, OSX 10.9.2).
+All tests are run on my development system (2014 Macbook Pro 13", 3.0Ghz dual core Intel i7, 16GB RAM, OS X 10.10.3).
 
 ### Message Throughput
 
@@ -14,8 +14,8 @@ The goal is to maximize the use of multi-core systems.
 
 Each benchmark was run 3 times:
 
-- MRI Ruby 2.1.1: (29525, 29271, 29816) = 29,537 messages/second (average)
-- Jruby 1.7.11 with Java 1.7.0_51: (95002, 96427, 96539) = 95,989 messages/second (average)
+- MRI Ruby 2.2.2: (50611, 49633, 50011) = 50,085 messages/second (average)
+- Jruby 1.7.20 with Java 1.8.0_31: (167630, 173025, 173175) = 171,276 messages/second (average)
 
 #### Tuning
 
@@ -28,4 +28,4 @@ This had no noticable benefit for MRI, but it did have a large benefit for JRuby
 #### Conclusion
 
 JRuby provided a substantial performance boost over MRI Ruby.
-It is recommended that you use Tribe with JRuby 1.7 and Java 7 due to its increased thread and garbage collector performance.  Also based on past benchmarks, Ruby 2.1.1 performs substantially better than older versions of MRI (even 2.0).  Most likely this is due to the much improved garbage collector.
+It is recommended that you use Tribe with the latest JRuby 1.7.X and Java 8 due to its increased thread and garbage collector performance.  Also based on past benchmarks, Ruby 2.2.X performs substantially better than older versions of MRI (2.0 & 2.1).  Most likely this is due to the much improved garbage collector.
